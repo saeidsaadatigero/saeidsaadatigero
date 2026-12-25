@@ -1,123 +1,198 @@
 <div align="center">
 
-  <!-- Static Name -->
-  <h1 style="color: #00C853; margin-bottom: 10px; font-size: 2.8rem;">
-    Saeid Saadatigero
-  </h1>
+# SAEID SAADATIGERO
 
-  <!-- Typing Subtitles -->
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=26&duration=3500&color=00C3FF&center=true&vCenter=true&width=720&lines=Backend+Engineer+%26+AI+Assisted+Development" alt="Title" />
-  </p>
+### PYTHON BACKEND ENGINEER · AI ENGINEER · QUANTITATIVE TRADING
 
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=23&duration=4000&color=AAAAAA&center=true&vCenter=true&width=680&lines=Algorithmic+Trading+Specialist+%7C+Automation+Expert" alt="Subtitle" />
-  </p>
-  <!-- Skill Icons - مرتب و تمیز -->
-  <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,redis,postgresql,mongodb,docker,linux,nginx,git,gitlab,github,opencv,pytorch,tensorflow,postman,bootstrap,html,css,js,tailwind&theme=dark&perline=9" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00F5A0&center=true&vCenter=true&width=850&lines=Engineering+Scalable+Backend+Systems;Building+AI-Powered+Applications+%26+Agents;Exploring+Algorithmic+Forex+%26+Crypto+Trading;Turning+Complex+Problems+Into+Reliable+Software" alt="Typing SVG" />
+
+<p>
+  <img src="https://img.shields.io/badge/Python-Expertise-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-Backend-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Engineering-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithmic-Trading-00C896?style=flat-square&logo=tradingview&logoColor=white" />
 </p>
 
-  <br>
-</div>
-
-### 🚀 About Me
-
-Mid-Level Software Developer with 3 years of experience in Python development, specializing in backend technologies (Django/DRF, FastAPI) and artificial intelligence. My approach is based on AI-assisted development using tools such as Claude, Codex, Gemini CLI, and DeepSeek: I independently design and select the architecture and frameworks, use AI tools to drive implementation forward, and read, review, test, debug, and refactor the generated code. I am also familiar with various frameworks and technology stacks, including Node.js, Laravel, React, Next.js, and others. My foundation in Python, security concepts (key and token management), and web technologies (HTML/CSS/JS, Bootstrap, Tailwind) comes from several training courses and approximately 5 years of hands-on experience. My 13 years of IT experience, including working as a technical hardware and operating systems technician, provide a strong background in Linux, networking, and troubleshooting.
-
-In practice, I have deployed a Django store and an automation bot in production across two Ubuntu servers (Gunicorn, Nginx, Celery/Redis, PostgreSQL, and more than 63 tests), which have processed over 174 real orders. I have also developed a multi-agent trading bot (MT5 and LLM) from scratch and have been improving it for approximately one year. I am familiar with integrating LLMs, agents, and NLP into personal projects, and I am looking to gain experience working on AI products at production scale. I have also worked in an Agile environment at a Science and Technology Park. I am looking for a team where I can grow in Python backend development and AI.
-
----
-
-### 🛠️ Core Skills & Technologies
-
-#### **Backend Development**
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-092E20?logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?logo=json-web-tokens&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black)
-
-#### **Artificial Intelligence & Machine Learning**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
-![LLMs](https://img.shields.io/badge/LLMs-4285F4?logo=openai&logoColor=white)
-
-#### **Computer Vision & Audio Processing**
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-FF6F00?logo=opencv&logoColor=white)
-![Speech Processing](https://img.shields.io/badge/Speech%20Processing-00B4FF?logo=audio&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00B4FF?logo=robot&logoColor=white)
-
-#### **Databases & DevOps**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
-
-#### **Trading & Quantitative**
-![MetaTrader5](https://img.shields.io/badge/MetaTrader_5-000000?logo=metatrader&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/PPO-FF6F00?logo=reinforcement-learning&logoColor=white)
-
----
-
-### 🌟 Featured Projects
-
-**🍎 [Apple ID Personalization Platform](https://github.com/saeidsaadatigero/Apple-ID-Personalization-Platform/blob/main/README.md)**  
-Intelligent automation tool for Apple ID login, security questions handling, and account management.
-
-**🦁 [Persian Lion AI Trader](https://github.com/saeidsaadatigero/PersianLionTrader)**  
-Advanced algorithmic trading engine with LLM-powered risk management for MetaTrader 5.
-
-**🔍 [Real-time ANPR System](https://github.com/saeidsaadatigero/car_plate_recognition)**  
-High-accuracy Iranian license plate recognition using YOLOv3 + Tesseract OCR.
-
-**🌐 [FastAPI Secure Proxy Bridge](https://github.com/saeidsaadatigero/fastAPI_Bridge_secure_proxy_service)**  
-Production-grade transparent reverse proxy with API key authentication.
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com?user=saeidsaadatigero&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-      </td>
-      <td>
-        <img src="https://awesome-github-stats.azurewebsites.net/user-stats/saeidsaadatigero?cardType=level&preferLogin=false&theme=dark" alt="GitHub Stats" />
-      </td>
-    </tr>
-  </table>
-
-  <!-- Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saeidsaadatigero&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Graph" width="100%"/>
-
-  <!-- Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=saeidsaadatigero&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
-</div>
-
----
-
-### 🤝 Connect With Me
-
-<div align="center">
+<p>
   <a href="https://www.linkedin.com/in/saeid-saadatigero/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:saeidsaadatigero@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5A0,50:00C3FF,100:8B5CF6&height=2&section=header" width="100%" />
+
+</div>
+
+## `01 / ABOUT ME`
+
+I'm a Python Backend Developer and AI-focused Software Engineer with 3+ years of Python development experience and approximately 13 years of broader IT experience.
+
+I design and build backend systems, intelligent automation workflows, AI-powered applications, and algorithmic trading solutions.
+
+My engineering approach combines **software architecture, independent technical decision-making, AI-assisted development, and production-oriented problem solving.**
+
+### What I Do
+
+- **Backend Engineering:** Building scalable APIs and backend applications using Python, Django, DRF, and FastAPI.
+- **AI & LLM Engineering:** Integrating LLMs, NLP, multi-agent systems, RAG, and intelligent automation into practical applications.
+- **Algorithmic Trading:** Developing Python-based trading systems for Forex and Crypto, including MetaTrader 5 integration, strategy development, and AI-assisted risk management.
+- **AI-Assisted Engineering:** Using Claude, Codex, Gemini CLI, and DeepSeek to accelerate implementation while independently handling architecture, code review, testing, debugging, and refactoring.
+- **Infrastructure & DevOps:** Deploying and maintaining applications using Linux, Docker, PostgreSQL, Redis, Celery, Gunicorn, and Nginx.
+
+### Production Experience
+
+- Deployed a Django-based e-commerce platform and automation system across two Ubuntu servers.
+- Processed **174+ real orders** through production workflows.
+- Implemented **63+ automated tests**.
+- Worked with PostgreSQL, Redis, Celery, Gunicorn, Nginx, and REST APIs.
+- Built multi-agent AI and algorithmic trading projects from the ground up.
+
+---
+
+## `02 / ENGINEERING STACK`
+
+<div align="center">
+
+### Backend & API Engineering
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask&theme=dark" />
+
+<img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" />
+
+### AI, Machine Learning & Agents
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/NLP-00A8E8?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square" />
+<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" />
+
+### Databases, Infrastructure & DevOps
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,nginx,git,github,gitlab&theme=dark" />
+
+### Algorithmic Trading & Quantitative Systems
+
+<img src="https://img.shields.io/badge/MetaTrader_5-00A6A6?style=flat-square" />
+<img src="https://img.shields.io/badge/MQL5-00599C?style=flat-square" />
+<img src="https://img.shields.io/badge/Forex_Trading-00C896?style=flat-square" />
+<img src="https://img.shields.io/badge/Crypto_Trading-F7931A?style=flat-square" />
+<img src="https://img.shields.io/badge/Reinforcement_Learning-PPO-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Backtesting-2563EB?style=flat-square" />
+
+### AI-Assisted Development
+
+<img src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square" />
+<img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" />
+
 </div>
 
 ---
 
-**"Clean Architecture • Intelligent Automation • Reliable Systems"**
+## `03 / FEATURED PROJECTS`
+
+### 🦁 PersianLionTrader
+
+**AI-Powered Algorithmic Trading System**
+
+A Python-based multi-agent trading project for MetaTrader 5, exploring AI-assisted trading decisions, reinforcement learning, strategy evaluation, and risk management for Forex and Crypto markets.
+
+[Explore Repository →](https://github.com/saeidsaadatigero/PersianLionTrader)
+
+---
+
+### 🧠 LangGraph Multi-Agent Research
+
+**Multi-Agent Research & Writing Framework**
+
+A LangGraph-based research workflow featuring specialized agents, conditional routing, LLM-based evaluation, and automated research and writing pipelines.
+
+[Explore Repository →](https://github.com/saeidsaadatigero/langgraph-multi-agent-research)
+
+---
+
+### 🍎 Apple ID Personalization Platform
+
+**Django Backend & Intelligent Automation**
+
+A production-oriented platform for Apple ID services, account personalization, automation workflows, and order processing.
+
+[Explore Repository →](https://github.com/saeidsaadatigero/Apple-ID-Personalization-Platform)
+
+---
+
+### 🔍 Real-Time ANPR System
+
+**Computer Vision & OCR**
+
+An automatic license plate recognition project combining YOLO-based object detection and Tesseract OCR for Iranian license plate recognition.
+
+[Explore Repository →](https://github.com/saeidsaadatigero/car_plate_recognition)
+
+---
+
+### 🌐 FastAPI Secure Proxy Bridge
+
+**Secure API Infrastructure**
+
+A FastAPI-based reverse proxy service with API key authentication and request forwarding capabilities.
+
+[Explore Repository →](https://github.com/saeidsaadatigero/fastAPI_Bridge_secure_proxy_service)
+
+---
+
+## `04 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saeidsaadatigero&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5A0&icon_color=00C3FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saeidsaadatigero&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5A0" />
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=saeidsaadatigero&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5A0&fire=00C3FF&currStreakLabel=00F5A0" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saeidsaadatigero&bg_color=0D1117&color=00F5A0&line=00C3FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=saeidsaadatigero&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
+
+</div>
+
+---
+
+## `05 / CURRENT FOCUS`
+
+- Building production-ready Python backend systems.
+- Developing LLM-powered applications and multi-agent architectures.
+- Improving algorithmic trading strategies and MT5 integrations.
+- Exploring Reinforcement Learning and quantitative research.
+- Creating reusable AI engineering tools and developer workflows.
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING INTELLIGENT.
+
+**Clean Architecture · Intelligent Automation · Data-Driven Engineering**
+
+<a href="https://www.linkedin.com/in/saeid-saadatigero/">LinkedIn</a>
+ · 
+<a href="mailto:saeidsaadatigero@gmail.com">Email</a>
+ · 
+<a href="https://github.com/saeidsaadatigero">GitHub</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00C3FF,100:8B5CF6&height=100&section=footer" width="100%" />
+
+</div>
